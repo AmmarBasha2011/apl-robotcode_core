@@ -1,0 +1,20 @@
+{
+  "name": "robotcode_core",
+  "package": "robotcode-core",
+  "version": "1.0.0",
+  "title": "مكتبة robotcode_core — مكتبة robotcode للغة APL للغة APL",
+  "description": "مكتبة robotcode للغة APL. كلمات عربية للغة APL تلف حزمة robotcode.",
+  "entry": "robotcode_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "robotcode-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "robotcode_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-robotcode_core"
+}
